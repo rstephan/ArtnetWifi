@@ -47,6 +47,9 @@ THE SOFTWARE.
 #elif defined(ARDUINO_ARCH_AMEBAD)
 #include <WiFi.h>
 #include <functional>
+#elif defined(ARDUINO_ARCH_RENESAS)
+#include <WiFiS3.h>
+#include <functional>
 #else
 #error "Architecture not supported!"
 #endif
